@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Appliance Repair</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+      defer
+    ></script>
+    <script src="main.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="nav-container">
+        <div class="logo">Fix<span>IT</span> Appliance</div>
+
+        <nav id="nav">
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#booking">Book Repair</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Professional Home Appliance Repair</h1>
+            <p>Fast, reliable and affordable service across the USA</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="cta-primary">Book Repair</a>
+                <a href="tel:+1234567890" class="cta-secondary">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+      <h2>Our Services</h2>
+      <p>We offer comprehensive repair services for all your home appliances.</p>
+
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="service-card">
+                    <img src="./images/fridge_img.png">
+                    <h3>🧊 Refrigerator Repair</h3>
+                    <p>Fixing cooling problems.</p>
+                    <button>Learn More</button>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="service-card">
+                    <img src="./images/washing_machine_img.jpg">
+                    <h3>🧺 Washing Machine Repair</h3>
+                    <p>Repairing leaks and spinning problems.</p>
+                    <button>Learn More</button>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="service-card">
+                    <img src="./images/dishwasher_img.webp">
+                    <h3>🍽️ Dishwasher Repair</h3>
+                    <p>Drainage and cleaning issues.</p>
+                    <button>Learn More</button>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="service-card">
+                    <img src="./images/oven_img.avif">
+                    <h3>🔥 Oven Repair</h3>
+                    <p>Heating and electrical repairs.</p>
+                    <button>Learn More</button>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+
+        <h2>Book a Repair</h2>
+        <p>Fill out the form below to schedule a repair appointment.</p>
+        <div class="booking-container">
+
+            <form id="repairForm">
+
+                <input type="text" id="name" placeholder="👤 Your Name">
+                <div class="error" id="nameError"></div>
+
+                <input type="tel" id="phone" placeholder="📞 Phone Number">
+                <div class="error" id="phoneError"></div>
+
+                <textarea id="problem" placeholder="🛠 Describe the problem"></textarea>
+                <div class="error" id="problemError"></div>
+
+                <button class="booking-button" type="submit">Submit</button>
+
+            </form>
+
+            <div class="booking-image">
+                <img src="./images/smiling_worker.jpg">
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+
+<div class="footer-container">
+
+<div class="footer-brand">
+<h3>Fix<span>IT</span> Appliance</h3>
+</div>
+
+<div class="footer-socials">
+
+<a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+<a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+</div>
+
+</div>
+
+<p class="footer-copy">© 2026 FixIT Appliance Repair</p>
+
+</footer>
+
+    <a href="tel:+1234567890" class="sticky-call">
+        📞 Call Now
+    </a>
+  </body>
+</html>
